@@ -40,7 +40,7 @@ div#about-window {
     box-shadow: 13px 24px 0 #000000a3;
 }
     .ace_content * {
-    font-family: DOS, Monaco, Menlo, Consolas, "Courier New", monospace;
+    font-family: DOS, Fixedsys, Monaco, Menlo, Consolas, "Courier New", monospace;
     font-style: normal !important;
 }
 
@@ -281,7 +281,7 @@ sayHello(Alice)
         editor.setTheme("ace/theme/monokai");
         editor.getSession().setMode("ace/mode/javascript");
         editor.setFontSize(20)
-        editor.setOptions({ fontFamily: "DOS" })
+        editor.setOptions({ fontFamily: "DOS, Fixedsys, monospace" })
         editor.focus()
 
         try {

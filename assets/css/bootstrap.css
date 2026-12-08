@@ -221,8 +221,18 @@ textarea {
   }
 }
 
+/* "PxPlus IBM VGA 8x16" from The Ultimate Oldschool PC Font Pack by VileR
+   (https://int10h.org/oldschool-pc-fonts/), licensed under CC BY-SA 4.0.
+   Unlike Fixedsys it covers Latin Extended (Turkish, Romanian, etc.). */
 @font-face {
   font-family: 'DOS';
+  font-style: normal;
+  font-weight: normal;
+  src: url('fonts/WebPlus_IBM_VGA_8x16.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Fixedsys';
   font-style: normal;
   font-weight: normal;
   src: url('fonts/Fixedsys500c.eot');
@@ -231,7 +241,7 @@ textarea {
 
 body {
   margin: 0;
-  font-family: DOS, Monaco, Menlo, Consolas, "Courier New", monospace;
+  font-family: DOS, Fixedsys, Monaco, Menlo, Consolas, "Courier New", monospace;
   font-size: 18px;
   line-height: 20px;
   color: #bbbbbb;
@@ -1018,7 +1028,7 @@ address {
 code,
 pre {
   padding: 0;
-  font-family: DOS, Monaco, Menlo, Consolas, "Courier New", monospace;
+  font-family: DOS, Fixedsys, Monaco, Menlo, Consolas, "Courier New", monospace;
   font-size: 18px;
   color: #555555;
   -webkit-border-radius: 0;
@@ -1118,7 +1128,7 @@ input,
 button,
 select,
 textarea {
-  font-family: DOS, Monaco, Menlo, Consolas, "Courier New", monospace;
+  font-family: DOS, Fixedsys, Monaco, Menlo, Consolas, "Courier New", monospace;
 }
 
 label {
@@ -4332,7 +4342,7 @@ input[type="submit"].btn.btn-mini {
 .navbar-search .search-query {
   padding: 4px 12.4px;
   margin-bottom: 0;
-  font-family: DOS, Monaco, Menlo, Consolas, "Courier New", monospace;
+  font-family: DOS, Fixedsys, Monaco, Menlo, Consolas, "Courier New", monospace;
   font-size: 18px;
   font-weight: normal;
   line-height: 1;
